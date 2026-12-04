@@ -1,4 +1,5 @@
-<<<<<<< HEAD
+ <div align="center">
+
 <p align="center">
   <img
     src="./Sentinel%20AI%20Cyber%20Defense%20Dashboard.png"
@@ -8,85 +9,105 @@
 </p>
 
 # 🛡️ SENTINEL AI
-### AI-Powered Web Threat Detection & Digital Trust Intelligence
 
-<p align="center">
-  **Investigate. Detect. Understand. Protect.**
-</p>
+### AI-POWERED WEB THREAT DETECTION & DIGITAL TRUST INTELLIGENCE
 
-<p align="center">
-  A cybersecurity intelligence platform designed to help users investigate suspicious websites, identify potential scams, and understand digital threats through evidence-based analysis.
-</p>
+**Investigate. Detect. Understand. Protect.**
 
-<p align="center">
-  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-  ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-  ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-  ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-</p>
+A cybersecurity intelligence platform designed to help users investigate suspicious websites, identify potential scams, and understand digital threats through evidence-based analysis.
 
----
+<br/>
 
-## 📌 Table of Contents
+<img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 
-- [About the Project](#-about-the-project)
-- [Problem Statement](#-problem-statement)
-- [Key Features](#-key-features)
-- [How It Works](#-how-it-works)
-- [Technology Stack](#-technology-stack)
-- [System Architecture](#-system-architecture)
-- [Project Structure](#-project-structure)
-- [Getting Started](#-getting-started)
-- [Environment Configuration](#-environment-configuration)
-- [Running the Application](#-running-the-application)
-- [Security Considerations](#-security-considerations)
-- [Limitations](#-limitations)
-- [Future Improvements](#-future-improvements)
-- [Contributing](#-contributing)
-- [License](#-license)
+<br/><br/>
+
+[Explore Repository](https://github.com/Sanhita2006/sentinel-ai) · [Report an Issue](https://github.com/Sanhita2006/sentinel-ai/issues) · [MIT License](LICENSE)
+
+</div>
 
 ---
 
-## 🚀 About the Project
+# 📌 TABLE OF CONTENTS
 
-**SENTINEL AI** is an AI-powered web threat detection and digital trust intelligence project developed to make cybersecurity investigation more accessible and understandable.
+- [About the Project](#-01--about-the-project)
+- [Problem Statement](#-02--problem-statement)
+- [Key Features](#-03--key-features)
+- [How It Works](#-04--how-it-works)
+- [Technology Stack](#-05--technology-stack)
+- [System Architecture](#-06--system-architecture)
+- [Project Structure](#-07--project-structure)
+- [Getting Started](#-08--getting-started)
+- [Environment Configuration](#-09--environment-configuration)
+- [Security & Responsible Usage](#-10--security--responsible-usage)
+- [Limitations](#-11--limitations)
+- [Future Roadmap](#-12--future-roadmap)
+- [Contributing](#-13--contributing)
+- [License](#-14--license)
 
-Suspicious URLs, phishing websites, fraudulent messages, and misleading online content can expose users to financial loss, identity theft, and privacy risks.
+---
 
-SENTINEL AI brings together website investigation capabilities, security analysis modules, and locally hosted AI assistance in one platform.
+# 🚀 01 — ABOUT THE PROJECT
 
-Instead of presenting only a simple safe-or-unsafe label, the project aims to make security findings easier to understand through risk assessment, technical evidence, and AI-generated explanations.
+### The internet is growing. So are digital threats.
+
+Every day, users encounter suspicious websites, phishing links, fraudulent messages, misleading domains, and potentially unsafe online services.
+
+Identifying these threats is becoming increasingly difficult because security information is scattered across different tools and platforms.
+
+**SENTINEL AI** aims to simplify this process by bringing multiple cybersecurity investigation capabilities into one unified intelligence platform.
+
+It combines:
+
+- Website investigation and URL analysis.
+- Phishing detection workflows.
+- Scam message analysis.
+- TLS certificate intelligence interface.
+- Threat intelligence integration.
+- Evidence-based risk assessment.
+- Locally hosted AI-assisted explanations.
 
 ### 🎯 Our Mission
 
-To make digital threat investigation more understandable, accessible, and evidence-driven.
+To make cybersecurity investigation more accessible, understandable, and evidence-driven.
+
+<blockquote>
+  <b>Our Vision</b>
+
+  Help users move beyond simple security warnings and understand the evidence behind potential digital threats.
+</blockquote>
 
 ---
 
-## ⚠️ Problem Statement
+# ⚠️ 02 — PROBLEM STATEMENT
 
-Online users face several cybersecurity challenges:
+### The challenges of today's digital world
 
-- Phishing websites designed to imitate legitimate services.
-- Fraudulent messages containing suspicious links or payment requests.
-- Misconfigured websites and potentially insecure configurations.
-- Difficulty understanding TLS certificates and domain security information.
-- Threat intelligence scattered across different security sources.
-- Security warnings that do not clearly explain the evidence behind them.
+| Cybersecurity Challenge | SENTINEL AI Approach |
+|---|---|
+| Suspicious websites | Website investigation |
+| Phishing attempts | Phishing detection workflows |
+| Fraudulent messages | Scam message analysis |
+| Domain security concerns | DNS and URL investigation |
+| Certificate trust information | TLS certificate intelligence interface |
+| Scattered threat information | Threat intelligence integration |
+| Difficult technical findings | AI-assisted explanations |
+| Unclear security warnings | Evidence-based risk scoring |
 
 ### 💡 Our Approach
 
-SENTINEL AI combines multiple investigation and analysis components into a unified interface.
-
-The goal is to help users move from a suspicious URL or message to a more informed security assessment.
+Instead of relying on one security signal, SENTINEL AI brings together multiple investigation components to provide a more understandable security assessment.
 
 ---
 
-## ✨ Key Features
+# ✨ 03 — KEY FEATURES
 
-### 1. 🌐 Website Investigation
+## 🌐 1. Website Investigation
 
 Investigate submitted URLs and collect security-related information.
 
@@ -94,70 +115,70 @@ The backend investigation engine includes:
 
 - URL parsing and normalization.
 - URL validation.
-- SSRF protection checks.
-- DNS resolution and DNS record analysis.
+- Server-Side Request Forgery (SSRF) protection checks.
+- DNS resolution and record analysis.
 - Heuristic-based suspicious URL detection.
 - Threat intelligence feed integration.
 - Evidence-based risk scoring.
 
-The investigation engine is designed to combine multiple signals instead of relying on a single indicator.
+The goal is to combine multiple technical signals rather than relying on a single indicator.
 
-### 2. 🎣 Phishing Detection
+## 🎣 2. Phishing Detection
 
-The platform includes a phishing detection module intended to help identify suspicious websites and phishing-related indicators.
+A dedicated phishing detection interface designed to help users investigate suspicious websites.
 
-Potential investigation signals include:
+Investigation signals include:
 
 - Suspicious URL patterns.
 - Unusual domain structures.
 - Potentially misleading URL characteristics.
 - Security findings from the investigation engine.
 
-A phishing assessment should be interpreted alongside its supporting evidence.
+## 💬 3. Scam Message Analysis
 
-### 3. 💬 Scam Message Analysis
+Analyze suspicious message content to identify potential scam and social-engineering indicators.
 
-SENTINEL AI includes a Scam Message Analysis interface and backend analysis workflow.
+The workflow is intended to identify:
 
-Users can submit suspicious message content for analysis.
-
-The analysis workflow is intended to help identify:
-
-- Suspicious or potentially fraudulent language.
+- Suspicious or fraudulent language.
 - Urgent payment-related requests.
 - Requests for sensitive information.
 - Suspicious links extracted from messages.
-- Potential impersonation and social-engineering indicators.
+- Potential impersonation attempts.
 
-The application uses a locally hosted Ollama model for AI-assisted analysis.
+The application includes a locally hosted Ollama model for supported AI-assisted analysis.
 
-### 4. 🔐 TLS Certificate Intelligence
+## 🔐 4. TLS Certificate Intelligence
 
-The project includes a TLS Certificate Analysis module in its interface.
+A dedicated interface for presenting certificate-related trust information.
 
-This module is intended to present certificate-related trust information, helping users understand HTTPS and certificate security.
+It helps users understand HTTPS and certificate security information.
 
 The completeness of certificate inspection depends on the implemented backend checks and available certificate data.
 
-### 5. 🧠 AI-Powered Security Assistance
+## 🧠 5. AI-Powered Security Assistance
 
 SENTINEL AI integrates local AI inference through Ollama.
 
-The current configured model is:
+<details>
+<summary><b>Local AI Configuration</b></summary>
 
-**Qwen 3.5 4B**
+| Component | Configuration |
+|---|---|
+| AI Runtime | Ollama |
+| Configured Model | Qwen 3.5 4B |
+| Local Service | `http://127.0.0.1:11434` |
+| Inference Type | Local model inference |
 
-The local Ollama service is configured using:
+</details>
 
-`http://127.0.0.1:11434`
+AI assistance aims to make technical security findings easier to understand.
 
-AI assistance is intended to make technical security information easier to understand.
-
-### 6. 📊 Risk Assessment & Explainable Evidence
+## 📊 6. Risk Assessment & Explainable Evidence
 
 The backend includes a risk-scoring component.
 
-Relevant implementation modules include:
+Important investigation modules include:
 
 - `scoring.ts`
 - `heuristics.ts`
@@ -165,162 +186,266 @@ Relevant implementation modules include:
 - `dns.ts`
 - `threatFeeds.ts`
 
-The objective is to combine technical signals into a structured assessment.
+These components contribute to structured security assessments.
 
-A risk score should be interpreted together with the findings and evidence that support it.
+A risk score should always be interpreted alongside its supporting evidence.
 
-### 7. 🛡️ Security Assessment
+## 🛡️ 7. Security Assessment
 
-The project includes a Security Assessment interface for presenting website security-related information.
+A dedicated interface for presenting website security-related information.
 
-Its actual coverage depends on the checks implemented and the evidence returned by the backend.
+The actual coverage depends on the checks implemented and the evidence returned by the backend.
 
-### 8. 📡 Threat Intelligence
+## 📡 8. Threat Intelligence
 
-The investigation backend includes a threat-feed integration component.
+Threat-feed integration provides additional context during suspicious URL and domain investigations.
 
-Threat intelligence can provide additional context when investigating suspicious domains and URLs.
+Feed availability and coverage depend on configured sources.
 
-Feed availability and coverage depend on the configured sources.
+## 📄 9. Reports & Investigation History
 
-### 9. 📄 Reports & Investigation History
+Dedicated application sections help users review investigation information and navigate security findings.
 
-The application includes dedicated interface sections for reports and investigation history.
-
-These sections are intended to help users review investigation information and navigate security findings.
-
-### 10. ⛓️ Blockchain Verification Interface
+## ⛓️ 10. Blockchain Verification Interface
 
 SENTINEL AI includes a Blockchain Verification interface as part of its digital trust concept.
 
-A cryptographic, tamper-evident report registry is a planned direction for strengthening report integrity.
-
-The presence of this interface alone does not establish that an on-chain registry or independent transaction verification is operational.
+A cryptographic, tamper-evident report registry is a potential future enhancement. The current interface should not be interpreted as proof of an operational on-chain verification system.
 
 ---
 
-## 🔄 How It Works
+# 🔄 04 — HOW IT WORKS
 
-A typical investigation workflow is designed around the following stages:
+### From suspicious input to an informed security assessment.
 
-```text
-       USER INPUT
-    URL / Domain / Message
-             |
-             v
-     INPUT PROCESSING
-   Parsing and Validation
-             |
-             v
-    SECURITY INVESTIGATION
-    +--------+---------+
-    |        |         |
-   DNS   Heuristics  Threat Feeds
-    |        |         |
-    +--------+---------+
-             |
-             v
-       RISK ASSESSMENT
-    Evidence & Risk Scoring
-             |
-             v
-       AI ASSISTANCE
-   Human-readable Explanation
-             |
-             v
-       INVESTIGATION
-           REPORT
+The investigation workflow follows a structured process involving input validation, technical investigation, risk scoring, and AI-assisted explanation.
+
+```mermaid
+flowchart TD
+
+    A(["👤 USER INPUT<br/>URL / Domain / Message"])
+
+    B["🔍 INPUT PROCESSING<br/>Parsing & Validation"]
+
+    C["🛡️ SECURITY INVESTIGATION"]
+
+    D["🌐 DNS ANALYSIS"]
+    E["🧩 HEURISTIC ANALYSIS"]
+    F["📡 THREAT INTELLIGENCE"]
+
+    G["📊 RISK ASSESSMENT<br/>Evidence & Risk Scoring"]
+
+    H["🧠 AI ASSISTANCE<br/>Human-readable Explanation"]
+
+    I["📄 INVESTIGATION REPORT<br/>Security Findings"]
+
+    J(["✅ INFORMED SECURITY DECISION"])
+
+    A --> B
+    B --> C
+
+    C --> D
+    C --> E
+    C --> F
+
+    D --> G
+    E --> G
+    F --> G
+
+    G --> H
+    H --> I
+    I --> J
+
+    style A fill:#172554,color:#FFFFFF,stroke:#60A5FA
+    style C fill:#164E63,color:#FFFFFF,stroke:#22D3EE
+    style G fill:#713F12,color:#FFFFFF,stroke:#FBBF24
+    style H fill:#312E81,color:#FFFFFF,stroke:#A78BFA
+    style I fill:#14532D,color:#FFFFFF,stroke:#4ADE80
+    style J fill:#14532D,color:#FFFFFF,stroke:#4ADE80
 ```
 
-The exact workflow varies depending on the selected analysis module.
+### Understanding the Workflow
+
+| Stage | Process | Purpose |
+|---|---|---|
+| 01 | User Input | Accept suspicious URL, domain, or message |
+| 02 | Input Processing | Parse and validate input |
+| 03 | Investigation | Run available security checks |
+| 04 | DNS Analysis | Collect domain-related information |
+| 05 | Heuristic Analysis | Evaluate suspicious patterns |
+| 06 | Threat Intelligence | Add available threat context |
+| 07 | Risk Assessment | Combine investigation signals |
+| 08 | AI Assistance | Generate understandable explanations |
+| 09 | Investigation Report | Present security findings |
+
+*The exact workflow varies depending on the selected analysis module.*
 
 ---
 
-## 🧰 Technology Stack
+# 🛠️ 05 — TECHNOLOGY STACK
 
-| Technology | Purpose |
+<div align="center">
+
+### Built With Modern Technologies
+
+*Powering an intelligent cybersecurity investigation experience.*
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,git,github&theme=dark&perline=8" alt="SENTINEL AI Technology Stack"/>
+
+</div>
+
+<br/>
+
+### 💻 Technology & Purpose
+
+<table>
+<thead>
+<tr>
+<th align="center">Technology</th>
+<th align="center">Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>⚛️ <b>React 19</b></td>
+<td>Component-based frontend application and user interface.</td>
+</tr>
+<tr>
+<td>🔷 <b>TypeScript</b></td>
+<td>Type-safe application development.</td>
+</tr>
+<tr>
+<td>⚡ <b>Vite</b></td>
+<td>Frontend development server and production build tooling.</td>
+</tr>
+<tr>
+<td>🎨 <b>Tailwind CSS</b></td>
+<td>UI styling and responsive interface design.</td>
+</tr>
+<tr>
+<td>🎯 <b>Lucide React</b></td>
+<td>Interface icons.</td>
+</tr>
+<tr>
+<td>✨ <b>Motion</b></td>
+<td>UI animations and motion effects.</td>
+</tr>
+<tr>
+<td>🟩 <b>Node.js</b></td>
+<td>Backend JavaScript runtime.</td>
+</tr>
+<tr>
+<td>🚀 <b>Express.js</b></td>
+<td>Backend server and REST API handling.</td>
+</tr>
+<tr>
+<td>🦙 <b>Ollama</b></td>
+<td>Locally hosted AI inference.</td>
+</tr>
+<tr>
+<td>🧠 <b>Qwen 3.5 4B</b></td>
+<td>Configured local AI model.</td>
+</tr>
+<tr>
+<td>🔍 <b>Custom Heuristics</b></td>
+<td>Suspicious URL pattern analysis.</td>
+</tr>
+<tr>
+<td>🌐 <b>DNS Modules</b></td>
+<td>Domain and DNS investigation.</td>
+</tr>
+<tr>
+<td>📡 <b>Threat Feeds</b></td>
+<td>Threat intelligence integration.</td>
+</tr>
+</tbody>
+</table>
+
+---
+
+# 🏗️ 06 — SYSTEM ARCHITECTURE
+
+### How the components work together
+
+SENTINEL AI follows a frontend-and-backend architecture with a dedicated investigation engine and local AI inference layer.
+
+```mermaid
+flowchart TB
+
+    U(["👤 USER"])
+
+    subgraph FRONTEND["PRESENTATION LAYER"]
+        A["React Application"]
+        B["Dashboard & Investigation"]
+        C["Phishing & Scam Analysis"]
+        D["Security & Reports"]
+    end
+
+    subgraph BACKEND["BACKEND LAYER"]
+        E["Node.js + Express Server"]
+        F["API Routes & Request Processing"]
+    end
+
+    subgraph ENGINE["INVESTIGATION ENGINE"]
+        G["URL Parser & Validation"]
+        H["SSRF Protection"]
+        I["DNS Analysis"]
+        J["Heuristics & Risk Scoring"]
+        K["Threat Intelligence"]
+    end
+
+    subgraph AI["LOCAL AI LAYER"]
+        L["Ollama Runtime"]
+        M["Qwen 3.5 4B"]
+    end
+
+    U --> A
+    A --> B
+    A --> C
+    A --> D
+
+    B --> E
+    C --> E
+    D --> E
+
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    I --> J
+    J --> K
+
+    K --> L
+    L --> M
+
+    M --> N["AI-assisted Explanation"]
+    K --> O["Security Findings"]
+
+    N --> P(["📄 Investigation Results"])
+    O --> P
+
+    style U fill:#172554,color:#fff,stroke:#60A5FA
+    style E fill:#164E63,color:#fff,stroke:#22D3EE
+    style J fill:#713F12,color:#fff,stroke:#FBBF24
+    style M fill:#312E81,color:#fff,stroke:#A78BFA
+    style P fill:#14532D,color:#fff,stroke:#4ADE80
+```
+
+### Architecture Components
+
+| Layer | Responsibility |
 |---|---|
-| React | Frontend user interface |
-| TypeScript | Application development |
-| Vite | Frontend development and build tooling |
-| Tailwind CSS | UI styling |
-| Lucide React | Interface icons |
-| Motion | UI animations |
-| Node.js | Backend runtime |
-| Express.js | REST API server |
-| Ollama | Local AI inference |
-| Qwen 3.5 4B | Configured local AI model |
-| DNS modules | Domain and DNS investigation |
-| Custom heuristics | Suspicious URL analysis |
-| Threat feeds | Threat intelligence integration |
+| Frontend | React-based interface and investigation screens |
+| Backend | Express server and API request handling |
+| Investigation Engine | URL parsing, SSRF checks, DNS, heuristics and scoring |
+| Threat Intelligence | Integration with configured threat feeds |
+| Local AI | Ollama-based local model inference |
 
 ---
 
-## 🏗️ System Architecture
-
-SENTINEL AI follows a frontend-and-backend architecture.
-
-### Frontend
-
-The React application provides the user interface and investigation modules.
-
-### Backend
-
-The Express server handles API requests and connects the frontend with the investigation services.
-
-### Investigation Engine
-
-The backend investigation components handle:
-
-- URL parsing.
-- SSRF protection.
-- DNS checks.
-- Heuristic analysis.
-- Threat feed integration.
-- Risk scoring.
-
-### Local AI Layer
-
-Ollama provides local model inference for supported AI-assisted workflows.
-
-### Architecture Overview
-
-```text
-+-----------------------------+
-|       React Frontend        |
-|                             |
-| Dashboard / Investigation   |
-| Scam Analysis / Security    |
-+--------------+--------------+
-               |
-               v
-+-----------------------------+
-|       Express Backend       |
-|                             |
-| API Routes & Processing     |
-+--------------+--------------+
-               |
-               v
-+-----------------------------+
-|    Investigation Engine     |
-|                             |
-| Parser / DNS / SSRF          |
-| Heuristics / Threat Feeds   |
-| Risk Scoring                |
-+--------------+--------------+
-               |
-        +------+------+
-        |             |
-        v             v
-+---------------+  +----------------+
-| External      |  | Local Ollama   |
-| Threat Feeds  |  | Qwen 3.5 4B   |
-+---------------+  +----------------+
-```
-
----
-
-## 📁 Project Structure
+# 📁 07 — PROJECT STRUCTURE
 
 ```text
 sentinel-ai/
@@ -385,83 +510,77 @@ sentinel-ai/
 
 ---
 
-## ⚙️ Getting Started
+# 🚀 08 — GETTING STARTED
 
-Follow these instructions to run SENTINEL AI locally.
+### Run SENTINEL AI locally
 
-### Prerequisites
+#### Prerequisites
 
-Install the following:
+Make sure the following are installed:
 
 - [Node.js](https://nodejs.org/)
 - [Git](https://git-scm.com/)
 - [Ollama](https://ollama.com/)
 
-You will also need a compatible local AI model.
-
-### 1. Clone the Repository
+### Step 1 — Clone the repository
 
 ```bash
 git clone https://github.com/Sanhita2006/sentinel-ai.git
 ```
 
-### 2. Open the Project
+### Step 2 — Open the project
 
 ```bash
 cd sentinel-ai
 ```
 
-### 3. Install Dependencies
+### Step 3 — Install dependencies
 
 ```bash
 npm install
 ```
 
-### 4. Install the Local AI Model
+### Step 4 — Install the local AI model
 
 Make sure Ollama is installed and running.
-
-Pull the configured model:
 
 ```bash
 ollama pull qwen3.5:4b
 ```
 
-Verify that the model is available:
+Verify the model:
 
 ```bash
 ollama list
 ```
 
-### 5. Configure Environment Variables
+### Step 5 — Configure environment variables
 
 Create a `.env` file in the project root.
 
-Use `.env.example` as a reference and configure the required variables.
+Use `.env.example` as your reference.
 
-Do not upload your actual `.env` file or API keys to GitHub.
-
-### 6. Start the Application
+### Step 6 — Start the application
 
 ```bash
 npm run dev
 ```
 
-Open the local application in your browser:
+Open the application in your browser:
 
 ```text
 http://localhost:3000
 ```
 
-The Express server mounts the Vite development middleware and the backend API.
+The Express server mounts the Vite development middleware and backend API.
 
 ---
 
-## 🔑 Environment Configuration
+# 🔑 09 — ENVIRONMENT CONFIGURATION
 
-The application uses environment configuration for local services and optional integrations.
+SENTINEL AI uses environment configuration for local services and optional integrations.
 
-Example Ollama configuration:
+### Example Ollama configuration
 
 ```env
 OLLAMA_BASE_URL=http://127.0.0.1:11434
@@ -471,13 +590,15 @@ PORT=3000
 
 Additional variables may be required depending on the enabled integrations.
 
-Refer to `.env.example` and the relevant backend implementation before configuring optional API keys.
+Refer to `.env.example` and the relevant backend implementation.
 
-**Important:** Never commit real API keys, passwords, tokens, or private environment files.
+<blockquote>
+  <b>Security Reminder</b>
 
----
+  Never commit real API keys, passwords, access tokens, or private environment files to GitHub.
+</blockquote>
 
-## 🧪 Build & Validation
+### Build & Validation
 
 Build the frontend:
 
@@ -497,25 +618,25 @@ Start the development server:
 npm run dev
 ```
 
-For meaningful validation, test the application with both suspicious and benign inputs.
+Test using both suspicious and benign inputs.
 
 ---
 
-## 🔒 Security Considerations
+# 🔒 10 — SECURITY & RESPONSIBLE USAGE
 
 Security is a core consideration in SENTINEL AI.
 
-The backend includes an SSRF protection module and URL parsing/validation components.
+The backend includes URL parsing, validation, and SSRF protection components.
 
-Important security practices:
+### Security Practices
 
 - Validate and normalize user-provided URLs.
-- Apply SSRF protections before making outbound requests.
+- Apply SSRF protection before outbound requests.
 - Avoid exposing private environment variables.
 - Treat external threat-feed data as untrusted input.
-- Do not automatically trust HTTPS as proof that a website is legitimate.
-- Treat AI-generated explanations as assistance, not definitive security verdicts.
-- Use investigation evidence to support risk assessments.
+- Do not treat HTTPS as proof that a website is legitimate.
+- Treat AI-generated explanations as assistance, not definitive verdicts.
+- Support risk assessments with investigation evidence.
 
 ### Responsible Usage
 
@@ -525,52 +646,76 @@ Only investigate systems and resources that you are authorized to assess.
 
 ---
 
-## ⚖️ Limitations
+# ⚖️ 11 — LIMITATIONS
 
-SENTINEL AI is an evolving hackathon project.
+SENTINEL AI is an evolving cybersecurity project.
+
+Current limitations include:
 
 - Threat intelligence coverage depends on configured feeds.
-- AI output may be incomplete or incorrect.
-- Local AI performance depends on available hardware and model resources.
+- AI-generated output may be incomplete or incorrect.
+- Local AI performance depends on available hardware.
 - A low risk score does not guarantee that a website is safe.
-- Not every security module necessarily performs a complete automated scan.
-- TLS, blockchain, and other interface modules should be evaluated against their actual backend implementations before being treated as fully operational.
+- Not every interface module necessarily performs a complete automated scan.
+- TLS and blockchain modules must be evaluated against their actual backend implementations.
 - The platform should not replace professional security audits.
 
----
-
-## 🛣️ Future Improvements
-
-Potential improvements include:
-
-- Expanded phishing and malicious-domain intelligence.
-- More comprehensive TLS certificate inspection.
-- Additional threat intelligence providers.
-- Improved scam and social-engineering detection.
-- Better false-positive handling.
-- Evidence timelines and investigation history.
-- Downloadable, evidence-backed PDF reports.
-- Tamper-evident report verification with a blockchain registry.
-- More extensive automated security testing.
-- Performance improvements and broader test coverage.
+Transparency is important when interpreting cybersecurity results.
 
 ---
 
-## 🤝 Contributing
+# 🛣️ 12 — FUTURE ROADMAP
 
-Contributions and suggestions are welcome.
+Our goal is to evolve SENTINEL AI into a more comprehensive digital trust and cybersecurity intelligence platform.
 
-1. Fork the repository.
+| Upcoming Enhancement | Objective |
+|---|---|
+| Advanced Phishing Detection | Improve suspicious website identification |
+| Expanded Threat Intelligence | Add more threat intelligence providers |
+| Advanced TLS Analysis | More comprehensive certificate inspection |
+| Improved Scam Detection | Better social-engineering analysis |
+| Evidence Timeline | Improve investigation history |
+| PDF Security Reports | Downloadable evidence-backed reports |
+| Blockchain Registry | Tamper-evident report verification |
+| Automated Security Testing | Improve reliability and coverage |
+| Performance Optimization | Faster investigation workflows |
+
+---
+
+# 🤝 13 — CONTRIBUTING
+
+Contributions, suggestions, and improvements are welcome.
+
+### Contribution Workflow
+
+1. Fork this repository.
 2. Create a feature branch.
+
+```bash
+git checkout -b feature/your-feature
+```
+
 3. Make your changes.
-4. Test your changes.
-5. Submit a Pull Request describing the improvements.
+4. Test your implementation.
+5. Commit your changes.
+
+```bash
+git commit -m "Add: describe your feature"
+```
+
+6. Push your branch.
+
+```bash
+git push origin feature/your-feature
+```
+
+7. Open a Pull Request.
 
 Please avoid committing secrets, local environment files, or unnecessary generated files.
 
 ---
 
-## 📜 License
+# 📜 14 — LICENSE
 
 This project is distributed under the **MIT License**.
 
@@ -578,22 +723,20 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👩‍💻 Project
+<div align="center">
 
-**SENTINEL AI**
+# 🛡️ SENTINEL AI
 
-AI-Powered Web Threat Detection & Digital Trust Intelligence
+### Investigate Smart. Stay Alert. Build Digital Trust.
 
-GitHub Repository:  
-https://github.com/Sanhita2006/sentinel-ai
+**AI-Powered Web Threat Detection & Digital Trust Intelligence**
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-Sanhita2006-181717?style=for-the-badge&logo=github)](https://github.com/Sanhita2006)
 
-<p align="center">
-  **Built with a focus on safer, smarter, and more informed digital experiences.**
-</p>
+<br/>
 
-<p align="center">
-  🛡️ Investigate Smart. Stay Alert. Build Digital Trust.
-</p>
+*Built with a focus on safer, smarter, and more informed digital experiences.*
 
+**⭐ If you find this project interesting, consider giving it a star!**
+
+</div>
